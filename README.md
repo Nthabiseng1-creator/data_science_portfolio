@@ -1,34 +1,48 @@
 # data_science_portfolio
-Hello, welcome to my Data Science portfolio
+Hello! Welcome to my Data Science portfolio.
 
-I am a second year BSc Data Science student with an interest in data analysis, programming, statistics and machine learning.
-This repository documents my learning journey, practical work and projects as I continue developing my skills in Data Science.
+I am a second year BSc Data Science student interested in data analysis, programming, statistics and machine learning.
 
-# Skills and Technologies
-R programming
-Python
-Data Analysis
-Data Visualisation
-Statistics
-Data Manipulation
-Machine Learning (Learning)
+This repository showcases my learning journey, practical work and projects as I continue developing my skills in Data Science.
 
-# Projects
-I will use this section to showcase my Data Science projects, including :
+---
 
-Exploratory Data Analysis
-Data Visualisation and Dashboards
-Machine Learning
-Image Processing
+## Skills & Technologies
 
-# My Goals
+- R Programming
+- Python
+- Data Analysis
+- Data Visualisation
+- Statistics
+- Data Manipulation
+- Machine Learning (Currently Learning)
 
-Improve my programming skills
-Gain practical experience working with real world datasets
-Develop meaningful Data Science projects
-Build a strong foundation in Machine Learning
+---
 
-# About This Portfolio
+## Projects
 
-This portfolio is a reflection of my growth, learning and development as a Data Science student.
-Thank you for visiting!
+Here are the areas I will be exploring and showcasing through practical projects:
+
+- Exploratory Data Analysis (EDA)
+- Data Visualisation and Dashboards
+- Machine Learning
+- Image Processing
+
+Projects will be added as I develop and complete them.
+
+---
+
+## My Goals
+
+- Improve my programming skills.
+- Gain practical experience working with real-world datasets.
+- Develop meaningful Data Science projects.
+- Strengthen my understanding of Machine Learning.
+
+---
+
+## About Me
+
+I am continuously learning, exploring new technologies and challenging myself to become a better Data Scientist.
+
+Thank you for visiting my portfolio!
