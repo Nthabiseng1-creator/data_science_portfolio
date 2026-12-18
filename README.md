@@ -11,6 +11,7 @@ This repository showcases my learning journey, practical work and projects as I 
 
 - R Programming
 - Python
+- C++ (Basic)
 - Data Analysis
 - Data Visualisation
 - Statistics
